@@ -62,5 +62,4 @@ portfolio/
 ## 연락처
 
 이메일: jeewon.kwon.0817@gmail.com
-웹사이트: https://www.jwkwon0817.me
 GitHub: https://github.com/jwkwon0817

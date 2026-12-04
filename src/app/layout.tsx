@@ -10,14 +10,7 @@ export const metadata: Metadata = {
     description: 'Sunrin Internet High School Student',
     type: 'website',
     locale: 'ko_KR',
-    url: 'https://www.jwkwon0817.me',
     siteName: 'Jeewon Kwon',
-    images: [
-      {
-        url: 'https://www.jwkwon0817.me/_next/image?url=%2Fassets%2Fprofile.png&w=256&q=75',
-        alt: 'Jeewon Kwon',
-      },
-    ],
   },
 };
 
